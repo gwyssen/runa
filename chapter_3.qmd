@@ -1,0 +1,37 @@
+# Das geheimnisvolle Ding
+
+Etwa auf halbem Weg ruft Ravi plötzlich laut nach Runa. 
+Normalerweise macht er das, wenn er eine Beute entdeckt. 
+Aber dieses Mal ist es keine Beute zum Jagen.
+Mitten auf einer Lichtung steht ein seltsames Ding.
+
+Das Ding ist schwarz und aus hartem Material.
+Auf den ersten Blick findet Runa, das es ziemlich nutzlos aussieht.
+Essen kann man es jedenfalls nicht merkt sie, als sie kurz daran knabbert.
+Etwas bewegt sich aber. 
+Ravi hüpft näher und krächzt, "schau mal Runa, das Ding kann man entfalten". 
+Er steckt seinen Schnabel in einen schmalen Spalt an der Seite des Dings und tatsächlich, es klappt auf. 
+
+Runa und Ravi beugen sich gespannt vor: Was wohl darin zu finden ist?
+Futter? Gold? Eine Lösung für ihr Problem? Etwas um die Menschen zu vertreiben? Eine Karte für einen neuen Ort für das Flussrudel?
+
+Runa und Ravi erschrecken und springen schnell zurück: Beim Öffnen flackert die Innenseite des Dings auf.
+Aber Ravi fasst sich schnell wieder. 
+"Ich weiss was ist, Runa! Das ist so ein Menschending.", krächzt er aufgeregt. 
+"Ich hab das schon mal gesehen. 
+Die drücken darauf herum und mögen das wahnsinnig gern. 
+Manchmal können sie gar nicht damit aufhören rumzudrücken.
+Hier schau, da kann man die Tasten drücken und wenn man das richtig macht, kann der Computer zaubern!"
+
+Runa ist noch skeptisch aber setzt sich nochmals vor das Ding hin.
+"Kann es uns einen neuen Ort zaubern?" fragt Runa, immer noch etwas enttäuscht.
+"Vielleicht", meint Ravi hoffnungsvoll. "Probieren wirs aus. Verlieren können wir nichts."
+
+Auf dem Bildschirm erscheint ein Text.
+
+```{r}
+
+```
+
+ `PASSWORT EINGEBEN` `r webexercises::fitb(1000)`. 
+

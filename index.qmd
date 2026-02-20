@@ -1,0 +1,45 @@
+# Willkommen {.unnumbered}
+
+Schön bist du da.
+
+<span style="color:DarkSlateGray;">Auf dieser Seite findest du die Geschichte von Runa.</span>
+Aber bevor die Geschichte losgeht, findest du hier noch einige Infos.
+Dies ist nämlich keine normale Geschichte, sondern eine Tür in die Welt des Programmierens.
+Was das bedeutet? Das erklären wir nun.
+
+<span style="color:DarkSlateGray;">Diese Seite ist wie ein Buch - nur im Internet.</span>
+Das Buch erzählt eine Geschichte.
+Wie ein normales Buch hat es Kapitel, es hat einen Anfang und ein Ende. 
+Gleichzeitig ist dieses Buch aber auch interaktiv.
+Das bedeutet, dass du selber aktiv werden kannst.
+Jedes Kapitel enthält eines oder mehrere Rätsel, deren Lösungen du nur mit der Hilfe deines Gehirns und deines Computers lösen kannst.
+Nur wenn du beides einsetzt, kannst du die richtige Lösung finden.
+
+<span style="color:DarkSlateGray;">Wenn du das Buch liest und die Rätsel darin löst, lernst du, wie man einen Computer dazu benutzt ein Problem zu lösen.</span>
+Dafür musst du dem Computer sagen können, was er tun soll.
+Logischerweise musst du dafür eine Sprache sprechen (oder schreiben), die ein Computer versteht.
+Solche Sprachen werden [Programmiersprachen](lexikon.qmd#programmiersprache) genannt.
+Dem Computer in einer Programmiersprache zu sagen, was getan werden soll, wird <span style="color:LightSlateGray;">Programmieren</span> genannt.
+
+Eine von ganz vielen verschiedenen Programmiersprachen heisst ganz kurz und knapp <span style="color:LightSlateGray;">R</span>.
+In dieser Geschichte wirst du <span style="color:LightSlateGray;">[R](lexikon.qmd#p)</span> verwenden, um Rätsel zu lösen.
+Wenn du am Ende der Geschichte angelangt bist, wirst du schon ganz viel Programmieren erlernt haben. 
+Toll! Und keine Sorge, falls du mal feststeckst, helfen wir dir weiter!
+
+In jedem Kapitel findest du <span style="color:DarkSeaGreen;">R-Konsolen</span>.
+Was das ist, wird dir bald erklärt.
+Immer wenn eine R-Konsole auftaucht, kannst du selber programmieren.
+Hilfe findest du nebendran, bei <span style="color:LightSlateGray;">Tipps</span>.
+Wenn gar nichts mehr geht, dann kannst du ganz rechts auf <span style="color:LightSlateGray;">Lösung</span> tippen. 
+
+Die Geschichte von Runa und Ravi und ihrem Rudel wurde von Elin erfunden.
+Elin ist 10 Jahre alt und ihr Ziel war es Programmieren zu lernen.
+
+Gerda ist die Mutter von Elin und hat dieses Buch aus Elins Geschichten mit Programmierzeilen zusammengestrickt.
+Zusammen haben wir beide dabei ganz viel Neues gelernt.
+Wir hoffen es macht dir genau so viel Spass wie uns!
+
+Elin und Gerda
+
+
+

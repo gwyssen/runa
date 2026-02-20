@@ -1,0 +1,92 @@
+# Neue Bekanntschaft
+
+In diesem Moment erschrecken die beiden ein zweites Mal. 
+Vom Rande der Lichtung her hören sie ein leises Schluchzen.
+Sie verstecken sich, doch als das Weinen nicht aufhört, schleichen sie sich langsam näher. 
+Auf einem Baumstamm sitzend entdecken sie ein Mädchen mit kurzen, roten Haaren die ihr wuschelig vom Kopf abstehen. 
+Sie stützt den Kopf auf ihre Hände und scheint sehr traurig zu sein.
+
+"Die ist harmlos", flüstert Runa und landet mit einem grossen Sprung vor den Füssen des Mädchens.
+Nun ist es an dem Mädchen zu erschrecken. 
+Sie springt auf und schaut Runa und Ravi mit grossen Augen an: "Wer seid ihr?".
+
+Runa und Ravi erzählen ihr von sich und wohin sie unterwegs sind.
+Das Mädchen nickt traurig.
+"Ja, ich weiss. Ich bin nicht einverstanden mit den Plänen der Erwachsenen, aber sie sind stur und lassen sich nicht überzeugen."
+
+"Und weshalb bist du so traurig?", fragt Ravi.
+
+"Ich hatte Streit mit meinen Eltern. 
+Sie arbeiten für die Hotelleute und ich wollte, dass sie das lassen. Aber sie sagen, sie brauchen das Geld."
+
+Runa sitzt auf und meint, "dann haben wir ja dasselbe Ziel. Nur was machen wir?"
+Der neugierige Rabe hat aber ganz eine andere Frage: "Weisst du was dieses Ding auf der Lichtung ist?"
+Das Mädchen antwortet, "ja sicher. Das ist ein Laptop, ein tragbarer Computer."
+"Hilft uns das weiter?", fragt Runa.
+"Ich weiss es nicht, vielleicht schon. Computer können mächtig sein. 
+Aber ich kann den Computer nicht verwenden, weil ich das Passwort nicht kenne."
+
+"Lass es uns versuchen", meint Runa unbeeindruckt.
+Sie gehen zurück zum Ding auf der Lichtung und beugen sich über den Computer. 
+
+Auf dem Bildschirm steht immer noch 
+
+```{r}
+
+```
+
+`PASSWORT EINGEBEN` `r webexercises::fitb(1868)`
+
+Sie probieren einige Zahlen und Buchstaben aus. 
+Doch jedesmal zeigt der Computer ein rotes Kreuz. 
+Das falsche Passwort wurde eingegeben.
+
+"Hast du wirklich gar keine Idee, was die Erwachsenen hier eingeben?", fragt Ravi.
+"Hm", meint das Mädchen. 
+"Warte..., ich höre immer vier Klacks, wenn sie das Passwort eingeben an ihrem Arbeitscomputer.
+Und sie geben nur aus der obersten Zeile was ein. 
+Wahrscheinlich sind es nur Zahlen...".
+
+Ravi krächzt, "das ist ein Problem. Vier Zahlen, und jedesmal sind die Zahlen  0, 1, 2, 3, 4, 5, 6, 7, 8 und 9 möglich.
+Für alle Kombinationen der Zahlen sind das unendlich viele Möglichkeiten!"
+
+Das Mädchen lacht, "Nein, das sind nicht unendlich viele."
+
+Ravi entgegnet, "woher willst du das wissen, niemand weiss wie viele das sind!"
+
+Das Mädchen lacht wieder, "Na klar, das ist einfach.
+Ich muss nicht mal rechnen, um das zu wissen."
+
+Ravi flattert erstaunt.
+Er glaubt ihr nicht. 
+Das muss doch ein sehr schweres Rätsel sein.
+Und Runa hat nicht einmal 2 Sekunden gebraucht um es zu lösen?
+"Also, diese Lösung möchte ich gerne wissen!"
+
+Das Mädchen sagt, "es müssen natürlich `r webexercises::fitb(10000)` sein".
+
+<aside> <i class="fa-solid fa-arrow-left"></i> Hinweis: In diesen Bereich kannst du eine Lösung eingeben. Leuchtet das Feld grün, ist die eingegebene Zahl richtig. Leuchtet das Feld rot, ist sie noch nicht korrekt.
+
+`r webexercises::hide("Lösung")`
+`1000`
+`r webexercises::unhide()`
+
+</aside>
+
+
+Ravi krächzt, "Dann sind es halt nicht unendlich viele. Aber, niemals können wir die alle ausprobieren."
+
+Runa schnuppert am Computer und leckt dann langsam einmal darüber.
+So kommt eine Schrift zum Vorschein.
+"Moment mal. Da steht etwas, da war vorher ein Aufkleber!"
+
+`RGF`
+
+"Was bedeutet das?", fragt Runa.
+
+"Ich weiss es nicht", sagt das Mädchen.
+
+"Doch, ich hab eine Idee!", ruft Ravi plötzlich!
+
+`PASSWORT EINGEBEN` `r webexercises::fitb(1868)`
+

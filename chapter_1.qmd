@@ -1,0 +1,55 @@
+---
+filters:
+  - webr
+---
+# Runa
+
+
+::: tipp
+Wo geht's hin?
+
+:::
+
+::: info
+Schau...
+:::
+
+::: debugging
+Schau...
+:::
+
+::: {.super title="Das hast du super gemacht!"}
+Bravo!
+::: 
+
+Dies ist die Geschichte von Runa.
+
+Runa ist eine junge, schwarz-graue Timberwölfin.
+In Menschenjahren ist sie etwa 10 Jahre alt.
+Runa ist neugierig, mutig und kann sehr gut jagen.
+Sie hat vier Geschwister und liebt ihr Rudel.
+Ihr Rudel heisst Flussrudel. 
+Es besteht aus 20 Wölfen.
+Das Alphapaar vom Flussrudel sind Pristina und Hiro.
+
+Runa's bester Freund heisst Ravi und ist ein Rabe.
+Wölfe und Raben verstehen sich oft gut.
+Raben rufen, wenn sie Beute sehen, die Wölfe hören auf diesen Ruf und jagen dann das Tier.
+Als Dank kriegen die Raben auch von der Beute ab.
+
+Runa findet ihr Leben als Wölfin toll.
+Es gefällt ihr durch den Wald zu schleichen und aus dem klaren Fluss zu trinken.
+In letzter Zeit merkt sie jedoch, dass sich Pristina und Hiro immer sorgenvollere Mienen machen.
+Das ganze Rudel wird unruhiger, denn die Menschen, die früher weit fort gewohnt hatten, kommen immer näher.
+
+Runa ist gerade am Fluss am trinken. 
+Plötzlich schleicht sich jemand an.
+Es ist ihr Rabenfreund Ravi!
+"Hallo, Runa!"
+"Hallo, Ravi", entgegnet Runa vorsichtig.
+Wenn Ravi so schaut, dann führt er etwas im Schilde. 
+Ravi trinkt, doch plötzlich spritzt er ihr Wasser ins Gesicht.
+Das lässt Runa nicht einfach über sich ergehen und patscht mit der Tatze ins Wasser, um sich an Ravi zu rächen.
+Aber Ravi ist schneller und ist schon davon geflattert.
+Runa muss grinsen, mit Ravi wird es nie langweilig.
+

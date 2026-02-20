@@ -1,0 +1,332 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Runa",
+    "section": "",
+    "text": "Willkommen\nSchön bist du da.\nAuf dieser Seite findest du die Geschichte von Runa. Aber bevor die Geschichte losgeht, findest du hier noch einige Infos. Dies ist nämlich keine normale Geschichte, sondern eine Tür in die Welt des Programmierens. Was das bedeutet? Das erklären wir nun.\nDiese Seite ist wie ein Buch - nur im Internet. Das Buch erzählt eine Geschichte. Wie ein normales Buch hat es Kapitel, es hat einen Anfang und ein Ende. Gleichzeitig ist dieses Buch aber auch interaktiv. Das bedeutet, dass du selber aktiv werden kannst. Jedes Kapitel enthält eines oder mehrere Rätsel, deren Lösungen du nur mit der Hilfe deines Gehirns und deines Computers lösen kannst. Nur wenn du beides einsetzt, kannst du die richtige Lösung finden.\nWenn du das Buch liest und die Rätsel darin löst, lernst du, wie man einen Computer dazu benutzt ein Problem zu lösen. Dafür musst du dem Computer sagen können, was er tun soll. Logischerweise musst du dafür eine Sprache sprechen (oder schreiben), die ein Computer versteht. Solche Sprachen werden Programmiersprachen genannt. Dem Computer in einer Programmiersprache zu sagen, was getan werden soll, wird Programmieren genannt.\nEine von ganz vielen verschiedenen Programmiersprachen heisst ganz kurz und knapp R. In dieser Geschichte wirst du R verwenden, um Rätsel zu lösen. Wenn du am Ende der Geschichte angelangt bist, wirst du schon ganz viel Programmieren erlernt haben. Toll! Und keine Sorge, falls du mal feststeckst, helfen wir dir weiter!\nIn jedem Kapitel findest du R-Konsolen. Was das ist, wird dir bald erklärt. Immer wenn eine R-Konsole auftaucht, kannst du selber programmieren. Hilfe findest du nebendran, bei Tipps. Wenn gar nichts mehr geht, dann kannst du ganz rechts auf Lösung tippen.\nDie Geschichte von Runa und Ravi und ihrem Rudel wurde von Elin erfunden. Elin ist 10 Jahre alt und ihr Ziel war es Programmieren zu lernen.\nGerda ist die Mutter von Elin und hat dieses Buch aus Elins Geschichten mit Programmierzeilen zusammengestrickt. Zusammen haben wir beide dabei ganz viel Neues gelernt. Wir hoffen es macht dir genau so viel Spass wie uns!\nElin und Gerda",
+    "crumbs": [
+      "Willkommen"
+    ]
+  },
+  {
+    "objectID": "chapter_1.html",
+    "href": "chapter_1.html",
+    "title": "1  Runa",
+    "section": "",
+    "text": "Dies ist die Geschichte von Runa.\nRuna ist eine junge, schwarz-graue Timberwölfin. In Menschenjahren ist sie etwa 10 Jahre alt. Runa ist neugierig, mutig und kann sehr gut jagen. Sie hat vier Geschwister und liebt ihr Rudel. Ihr Rudel heisst Flussrudel. Es besteht aus 20 Wölfen. Das Alphapaar vom Flussrudel sind Pristina und Hiro.\nRuna’s bester Freund heisst Ravi und ist ein Rabe. Wölfe und Raben verstehen sich oft gut. Raben rufen, wenn sie Beute sehen, die Wölfe hören auf diesen Ruf und jagen dann das Tier. Als Dank kriegen die Raben auch von der Beute ab.\nRuna findet ihr Leben als Wölfin toll. Es gefällt ihr durch den Wald zu schleichen und aus dem klaren Fluss zu trinken. In letzter Zeit merkt sie jedoch, dass sich Pristina und Hiro immer sorgenvollere Mienen machen. Das ganze Rudel wird unruhiger, denn die Menschen, die früher weit fort gewohnt hatten, kommen immer näher.\nRuna ist gerade am Fluss am trinken. Plötzlich schleicht sich jemand an. Es ist ihr Rabenfreund Ravi! “Hallo, Runa!” “Hallo, Ravi”, entgegnet Runa vorsichtig. Wenn Ravi so schaut, dann führt er etwas im Schilde. Ravi trinkt, doch plötzlich spritzt er ihr Wasser ins Gesicht. Das lässt Runa nicht einfach über sich ergehen und patscht mit der Tatze ins Wasser, um sich an Ravi zu rächen. Aber Ravi ist schneller und ist schon davon geflattert. Runa muss grinsen, mit Ravi wird es nie langweilig.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Runa</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_2.html",
+    "href": "chapter_2.html",
+    "title": "2  Erste Schwierigkeiten",
+    "section": "",
+    "text": "Eines warmen Juniabends sind Runa und Ravi nahe beim Fluss am Spazieren.\n\n[Unterhaltung Runa und Ravi]\n\nPlötzlich erklingen Menschenschritte. Runa und Ravi ducken sich schnell ins dichte Gebüsch. Laute Stimmen sind zu hören: “Da, ein Wolf! Das muss einer dieses Flussrudels sein! Am besten erschiessen wir alle Wölfe, die hier leben. Dann können wir hier das Luxushotel bauen!” Der andere sagt, “sei beruhigt morgen kommen die Jäger und lösen das Problem.”\nRuna erschrickt. Sie hatte sich doch vorhin so leise durch den Wald geschlichen. Wie hatten die Menschen sie nur entdeckt? Runa erinnert sich an die leisen Worte einer alten, erfahrenen Rudelwölfin: “Gegen Menschen können Wölfe nichts ausrichten.”\nSo schnell sie kann rennt Runa los, um ihr Rudel zu warnen. Dabei raunt sie Ravi zu: “Los, die Menschen kommen! Wir müssen fort!”. Während ihre schnellen Beine sie geschickt durch den Wald tragen, tönt ein lauter Gedanke durch ihren Kopf: “Aber wohin?”\nKaum kommt sie bei dem Flussrudel an, wird sie umringt von den anderen Wölfen. Allen ist klar, dass Runa schlechte Nachrichten bringt. “Runa, was ist los?”, fragt Artemis, eine der anderen jungen Wölfe. “Die Menschen kommen”, knurrt Runa, immer noch heftig atmend von ihrem Sprint. “Zwei Menschen waren da. Ganz nahe an unserem Revier. Sie wollen uns erschiessen. Schon morgen schicken sie Jäger. Wir müssen sofort abhauen.”\nPristina richtet sich auf. Alle schauen die Leitwölfin an. “Danke, Runa.”, sagt Pristina langsam. “Jetzt muss ich mich mit Hiro besprechen. Bei Sonnenuntergang treffen wir uns wieder genau hier. Dann verkünden wir denn Plan.” Die Leitwölfin dreht sich ruhig um und trappt langsam in Richtung der Anhöhe auf der Hiro und sie sich immer besprechen, wenn etwas Wichtiges passiert..\nRuna rennt ihr nach. “Aber was tun wir nun? Sollten wir nicht sofort los? Was passiert mit uns?”, fragt sie ungeduldig und die Angst steht in ihren Augen. “Auch du wirst warten müssen, Runa. Zuerst werden Hiro und ich den Plan besprechen. Danach werden als Flussrudel entscheiden. Aber eines steht fest: Wir werden uns aufteilen müssen. Ein Rudel von 20 Wölfen kann nicht einfach verschwinden.” “Aber…”, ruft Runa. “Nein, Runa! Ich bin die Leitwölfin, nicht du!” Mit diesen Worten entfernt sich Pristina und Runa bleibt zurück.\nTraurig und verwirrt bleibt Runa erst einen kurzen Moment sitzen. Dann springt sie auf und läuft in den Wald zum Baum, wo Ravi sein Nest hat. Ravi sitzt dort und als er Runa entdeckt, probiert er sie sofort aufzumuntern, wie er es sonst immer tut. Er zupft an ihrem Fell, um sie zu necken. Er fliegt mit einem knappen Manöver unter ihrem Bauch durch. Er lässt sogar eine feinschmeckende Beere vor ihr fallen.\nAber das alles hilft nichts. Runa bleibt still stehen und schaut in die Ferne, wo eine feine, kaum sichtbare Rauchsäule aufsteigt. Dort, wo die Menschen wahrscheinlich ihr Lager aufgeschlagen haben. “Ich weiss nicht, was wir tun sollen Ravi. Hier ist kein Platz mehr für uns. Aber wo sollen wir hin mit so einem grossen Rudel? Pristina will es aufteilen, aber ich will doch mit allen zusammenbleiben.” Ravi weiss auch keine Antwort. Aber er erträgt es kaum, Runa so traurig zu sehen.\nPlötzlich springt Runa auf. “Komm Ravi. Wir schleichen uns in die Nähe der Menschen. Vielleicht erfahren wir etwas Näheres über ihre Pläne.”\nRavi krächzt erschrocken, “das ist eine ganz schlechte Idee, Runa. Sie haben uns heute schon einmal entdeckt! Zum Glück hatten sie kein Gewehr dabei!”\nAber Runa ist schon losgerannt. Ravi flattert ihr nach und sie machen sich auf den Weg zum Feuerplatz der Menschen. Sicherheitshalber fliegt Ravi immer einige Baumlängen voraus. Ein Rabe ist schliesslich weniger auffällig als ein Wolf. Und gegen Raben schienen die Menschen nichts zu haben, zumindest vorerst noch nicht.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Erste Schwierigkeiten</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_3.html",
+    "href": "chapter_3.html",
+    "title": "3  Das geheimnisvolle Ding",
+    "section": "",
+    "text": "Etwa auf halbem Weg ruft Ravi plötzlich laut nach Runa. Normalerweise macht er das, wenn er eine Beute entdeckt. Aber dieses Mal ist es keine Beute zum Jagen. Mitten auf einer Lichtung steht ein seltsames Ding.\nDas Ding ist schwarz und aus hartem Material. Auf den ersten Blick findet Runa, das es ziemlich nutzlos aussieht. Essen kann man es jedenfalls nicht merkt sie, als sie kurz daran knabbert. Etwas bewegt sich aber. Ravi hüpft näher und krächzt, “schau mal Runa, das Ding kann man entfalten”. Er steckt seinen Schnabel in einen schmalen Spalt an der Seite des Dings und tatsächlich, es klappt auf.\nRuna und Ravi beugen sich gespannt vor: Was wohl darin zu finden ist? Futter? Gold? Eine Lösung für ihr Problem? Etwas um die Menschen zu vertreiben? Eine Karte für einen neuen Ort für das Flussrudel?\nRuna und Ravi erschrecken und springen schnell zurück: Beim Öffnen flackert die Innenseite des Dings auf. Aber Ravi fasst sich schnell wieder. “Ich weiss was ist, Runa! Das ist so ein Menschending.”, krächzt er aufgeregt. “Ich hab das schon mal gesehen. Die drücken darauf herum und mögen das wahnsinnig gern. Hier schau, da kann man die Tasten drücken und wenn man das richtig macht, kann der Computer zaubern!”\nRuna ist noch skeptisch aber setzt sich nochmals vor das Ding hin. “Kann es uns einen neuen Ort zaubern?” fragt Runa, immer noch etwas enttäuscht. “Vielleicht”, meint Ravi hoffnungsvoll. “Probieren wirs aus. Verlieren können wir nichts.”\nAuf dem Bildschirm erscheint ein Text.\nPASSWORT EINGEBEN .",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Das geheimnisvolle Ding</span>"
+    ]
+  },
+  {
+    "objectID": "chapter_4.html",
+    "href": "chapter_4.html",
+    "title": "4  Neue Bekanntschaft",
+    "section": "",
+    "text": "Tip\n\n\n\n\nFunktion nachschauen und verwenden\nArgumente\nFlag (vorgegebene Argumente) Schlussrätsel: Funktion nachschauen und verwenden\n\n\n\nIn diesem Moment erschrecken die beiden ein zweites Mal. Vom Rande der Lichtung hören sie ein leises Schluchzen. Sie verstecken sich, doch als das Weinen nicht aufhört, schleichen sich langsam näher. Auf einem Baumstamm sitzend entdecken sie ein Mädchen mit kurzen, roten Haaren die ihr wuschelig vom Kopf abstehen. Sie stützt den Kopf auf ihre Hände und scheint sehr traurig zu sein. “Die ist harmlos”, flüstert Runa und landet mit einem grossen Sprung vor den Füssen des Mädchens.\nNun ist es an dem Mädchen zu erschrecken. Sie springt auf und schaut Runa und Ravi mit grossen Augen an: “Wer seid ihr?”.\nRuna und Ravi erzählen ihr von sich und wohin sie unterwegs sind. Das Mädchen nickt traurig. “Ja, ich weiss. Ich bin nicht einverstanden mit den Plänen der Erwachsenen, aber sie sind stur und lassen sich nicht überzeugen.”\n“Und weshalb bist du so traurig?”, fragt Ravi? “Ich hatte Streit mit meinen Eltern. Sie arbeiten für die Hotelleute und ich wollte, dass sie das lassen. Aber sie sagen, sie brauchen das Geld.” Runa sitzt auf und meint, “dann haben wir ja dasselbe Ziel. Nur was machen wir?”\nDer neugierige Rabe hat aber ganz eine andere Frage: “Weisst du was dieses Ding auf der Lichtung ist?”\nDas Mädchen antwortet, “ja sicher. Das ist ein Laptop, ein tragbarer Computer.”\n“Hilft uns das weiter?”, fragt Runa.\n“Ich weiss es nicht, vielleicht schon. Computer können mächtig sein. Aber ich kann den Computer nicht verwenden, weil ich das Passwort nicht kenne.” “Lass es uns versuchen”, meint Runa unbeeindruckt. Sie gehen zurück zum Ding auf der Lichtung und beugen sich über den Computer.\nAuf dem Computer steht PASSWORT EINGEBEN .\nDas Schloss der Truhe scheint zum Öffnen eine Zahlenkombination zu benötigen. Doch welche?\nRavi krächzt, “das ist ein Problem. Das Ding hat 3 Rädchen. Wenn man daran dreht sind bei jedem Rad die Zahlen 0, 1, 2, 3, 4, 5, 6, 7, 8 und 9 möglich. Für alle Kombinationen der Zahlen sind das unendlich viele Möglichkeiten!”\nRuna lacht, “Nein, das sind nicht unendlich viele.”\nRavi entgegnet, “woher willst du das wissen, niemand weiss wie viele das sind!”\nRuna lacht wieder, “Na klar, das ist einfach. Ich muss nicht mal rechnen, um das zu wissen.”\nRavi flattert erstaunt. Er glaubt ihr nicht. Das muss doch ein sehr schweres Rätsel sein. Und Runa hat nicht einmal 2 Sekunden gebraucht um es zu lösen? “Also, diese Lösung möchte ich gerne wissen!”\nRuna sagt, “es müssen natürlich  sein”.\n\n Hinweis: In diesen Bereich kannst du eine Lösung eingeben. Leuchtet das Feld grün, ist die eingegebene Zahl richtig. Leuchtet das Feld rot, ist sie noch nicht korrekt.\n\n\nLösung\n\n1000\n\n\nRavi krächzt, “Dann sind es halt nicht unendlich viele. Aber, niemals können wir die alle ausprobieren.”\nRuna schnuppert an der Truhe und leckt dann langsam einmal darüber. So kommt eine Schrift zum Vorschein.\nAuf der Truhe steht\n\nDie Truhe öffnet sich nur wem der Oktant aller Lösungen bekannt.\n\n\n[Elin: Bessere Idee für Aufschrift?]\n\nRuna überlegt. Dann gibt sie sorgfältig folgende Zahlen ein:\n\nDie Truhe öffnet sich langsam. Runa und Ravi beugen sich gespannt vor: Was wohl darin zu finden ist? Futter? Gold? Eine Lösung für ihr Problem? Etwas um die Menschen zu vertreiben? Eine Karte für einen neuen Ort für das Flussrudel?\nBeide blinzeln enttäuscht. In der Truhe ist nur ein Bildschirm und eine Tastatur zu finden. Was sollen sie damit nur anfangen?\nKaum ist der Deckel der Truhe vollständig aufgeklappt, beginnt der Bildschirm zu flimmern.\n“Das ist so ein Computerdings, Runa!” krächzt Ravi aufgeregt. “Ich hab das schon mal gesehen. Hier kann man die Tasten drücken und wenn man das richtig macht, kann der Computer zaubern!”\n“Kann er uns einen neuen Ort zaubern?” fragt Runa, immer noch etwas enttäuscht.\n“Vielleicht”, meint Ravi hoffnungsvoll. “Probieren wirs aus. Verlieren können wir nichts.”\nAuf dem Bildschirm erscheint ein Text.\n\nWillkommen in der Konsole.\n\n\nZuerst ein paar wichtige Hinweise.\n\n\nDie Konsole kann nichts kaputt machen. Aber sie kann mächtige Dinge möglich machen. Nur wenn du ihre Sprache sprichst, tut der Computer, um was du ihn bittest. In dieser Konsole kannst du die Sprache _R_ verwenden.\n\n\n1. In der Konsole kann R-Code eingegeben werden. Ein Wörterbuch findest du in der Truhe.\n\n\n2. Alles was in der Konsole steht, kann wieder gelöscht werden.\n\n\n3. Wenn du die in die Konsole geschriebene Anweisung ausführen willst, drücke den grünen Pfeil. \"Run Code\" bedeutet also: \"Führe den Code aus\". Du kannst auch die Anweisung markieren und drücke dann CtrlCtrl und EnterEnter gleichzeitig.\n\n\n4. Eingegebene Befehle und gespeicherte Elemente merkt sich der Computer. Sobald du diese Seite schliesst oder den Computer zuklappst, vergisst der Computer alles wieder.\n\n\n Konsole Tipp Lösung\n\n\nProbier es aus und drücke den grünen Pfeil links.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nDu kannst auch eigene Rechnungen eingeben:\nz.B. 1000/2, 3*4 oder 23-4+8\nFindest du die Lösung von 3*103+3-6?\n\n\nDrücke den grünen Pfeil links, um die Lösung von 1+1 zu erhalten.\nDu kannst auch weitere Rechnungen eingeben! Klicke dafür in das Feld direkt unter dem grauen Balken. Mit der Tastatur kannst du dort Zahlen, Zeichen und Buchstaben schreiben. Mit der ReturnReturn Taste (Pfeil zurück) kannst du das Eingegebene wieder löschen.\n\n\n\n3*103+3-6\n\n[1] 306\n\n\n\n\n\n\n[Elin: Was sollen sie nun berechnen? Was könnte ihnen helfen? Oder sollen sie die Truhe einfach mal zurück bringen zum Rudel zur abendlichen Besprechung?]\n\nSie finden eine Liste:\n\n\n\n\n\n\n\n\n\nZiel\nName der Funktion\nBeispiel\nTipps\n\n\n\n\nZusammenzählen von allen Zahlen in einer Box\nsum()\nsum(box)\nFunktioniert nur für Zahlen, nicht für Wörter\n\n\nAufmalen aller Zahlen in einer Box\nplot()\nplot(box)\nFunktioniert nur für Zahlen, nicht für Wörter\n\n\n\n\n Konsole Tipp Lösung\n\n\nProbier mal aus die Summe der Zahlen 1, 2, 3 und 4 mit einer Funktion zusammen zu zählen.\nSchau dafür in der gefundenen Liste nach!\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\n\nZuerst kommt immer die Funktion, z.B. sum( und dann das Argument oder die Argumente, z.B. 1, 2, 3, 4. Am Schluss muss die Klammer unbedingt wieder geschlossen werden ).\n\n\n\nsum(1,2,3,4)\n\n[1] 10",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Neue Bekanntschaft</span>"
+    ]
+  },
+  {
+    "objectID": "infos_und_hilfe.html",
+    "href": "infos_und_hilfe.html",
+    "title": "5  Infos und Hilfe",
+    "section": "",
+    "text": "In diesem Buch findest du verschiedene Textboxen, die dir helfen sollen:\n\n\n\n\n\n\nTippTipp!\n\n\n\nWo geht’s hin?\n\n\n\n\n\n\n\n\nInfoInfo!\n\n\n\nSchau…\n\n\n\n\n\n\n\n\nDebuggingDebugging!\n\n\n\nSchau…\n\n\n\n\n\n\n\n\nSuperDas hast du super gemacht!\n\n\n\nBravo!",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Infos und Hilfe</span>"
+    ]
+  },
+  {
+    "objectID": "lexikon.html",
+    "href": "lexikon.html",
+    "title": "Lexikon",
+    "section": "",
+    "text": "A",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#a",
+    "href": "lexikon.html#a",
+    "title": "Lexikon",
+    "section": "",
+    "text": "Argument\nEin Argument…",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#b",
+    "href": "lexikon.html#b",
+    "title": "Lexikon",
+    "section": "B",
+    "text": "B",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#c",
+    "href": "lexikon.html#c",
+    "title": "Lexikon",
+    "section": "C",
+    "text": "C",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#d",
+    "href": "lexikon.html#d",
+    "title": "Lexikon",
+    "section": "D",
+    "text": "D",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#e",
+    "href": "lexikon.html#e",
+    "title": "Lexikon",
+    "section": "E",
+    "text": "E",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#f",
+    "href": "lexikon.html#f",
+    "title": "Lexikon",
+    "section": "F",
+    "text": "F\n\nFunktion\nEine Funktion kannst du dir vorstellen wie ein Werkzeug. Jedes Werkzeug kann dir helfen bestimmte Aufgaben zu erledigen. Ein Hammer ist beispielsweise ein Werkzeug (Funktion), welches dir helfen kann einen Nagel einzuschlagen (Aufgabe). In R hat eine Funktion einen Namen und dahinter zwei Klammern. Die Klammern sind nützlich, denn die meisten Funktionen brauchen, um ihre Aufgabe gut erledigen zu können Infos oder Material von dir. Diese werden als Argumente in den Klammern eingegeben. Um einen Hammer nutzen zu können, brauchst du beispielsweise einen Nagel (Argument) und einen Ort wo du diesen einschlagen möchtest (Argument). Du kannst auch bestimmen in welchem Winkel (Argument) du den Nagel einschlagen möchtest. Beispiel: hammer(nagel, wand, im rechten Winkel)",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#g",
+    "href": "lexikon.html#g",
+    "title": "Lexikon",
+    "section": "G",
+    "text": "G",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#h",
+    "href": "lexikon.html#h",
+    "title": "Lexikon",
+    "section": "H",
+    "text": "H\n\nHTML\nHTML (Hypertext Markup Language) ist eine Auszeichnungssprache, die verwendet wird, um Webseiten zu strukturieren und Inhalte wie Text, Bilder und Links darzustellen. Es ist die Grundlage jeder Webseite und bestimmt, wie Inhalte im Browser angezeigt werden.",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#i",
+    "href": "lexikon.html#i",
+    "title": "Lexikon",
+    "section": "I",
+    "text": "I",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#j",
+    "href": "lexikon.html#j",
+    "title": "Lexikon",
+    "section": "J",
+    "text": "J",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#k",
+    "href": "lexikon.html#k",
+    "title": "Lexikon",
+    "section": "K",
+    "text": "K",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#l",
+    "href": "lexikon.html#l",
+    "title": "Lexikon",
+    "section": "L",
+    "text": "L",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#m",
+    "href": "lexikon.html#m",
+    "title": "Lexikon",
+    "section": "M",
+    "text": "M",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#n",
+    "href": "lexikon.html#n",
+    "title": "Lexikon",
+    "section": "N",
+    "text": "N",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#o",
+    "href": "lexikon.html#o",
+    "title": "Lexikon",
+    "section": "O",
+    "text": "O",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#p",
+    "href": "lexikon.html#p",
+    "title": "Lexikon",
+    "section": "P",
+    "text": "P\n\nProgrammiersprache\nStell dir vor, ein Computer ist wie ein Roboter. Er versteht aber keine normale Sprache wie Deutsch oder Englisch. Damit er also weiss, was er tun soll, braucht er Anweisungen in seiner Sprache. Diese besonderen Anweisungen nennt man Programmier-Code. Code kann in verschiedenen Sprachen geschrieben werden. Eine Programmiersprache ist also eine Art Geheimsprache zwischen dir und dem Computer. Mit ihr kannst du ihm sagen:\n\n“Schreibe diesen Text!”\n„Male ein Bild!“\n„Rechne etwas aus!“\n\noder sogar\n\n„Erstelle eine Website!”\n\nEs gibt viele verschiedene Programmiersprachen. Einige bekannte heissen z.B. Python, JavaScript oder Scratch. Mit einer Programmiersprache kannst du dem Computer also befehlen, etwas Cooles zu machen!\n\n\nPython",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#q",
+    "href": "lexikon.html#q",
+    "title": "Lexikon",
+    "section": "Q",
+    "text": "Q",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#r",
+    "href": "lexikon.html#r",
+    "title": "Lexikon",
+    "section": "R",
+    "text": "R\n\nR",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#s",
+    "href": "lexikon.html#s",
+    "title": "Lexikon",
+    "section": "S",
+    "text": "S",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#t",
+    "href": "lexikon.html#t",
+    "title": "Lexikon",
+    "section": "T",
+    "text": "T",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#u",
+    "href": "lexikon.html#u",
+    "title": "Lexikon",
+    "section": "U",
+    "text": "U",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#v",
+    "href": "lexikon.html#v",
+    "title": "Lexikon",
+    "section": "V",
+    "text": "V",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#w",
+    "href": "lexikon.html#w",
+    "title": "Lexikon",
+    "section": "W",
+    "text": "W",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#x",
+    "href": "lexikon.html#x",
+    "title": "Lexikon",
+    "section": "X",
+    "text": "X",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#y",
+    "href": "lexikon.html#y",
+    "title": "Lexikon",
+    "section": "Y",
+    "text": "Y",
+    "crumbs": [
+      "Lexikon"
+    ]
+  },
+  {
+    "objectID": "lexikon.html#z",
+    "href": "lexikon.html#z",
+    "title": "Lexikon",
+    "section": "Z",
+    "text": "Z",
+    "crumbs": [
+      "Lexikon"
+    ]
+  }
+]

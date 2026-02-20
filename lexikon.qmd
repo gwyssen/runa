@@ -1,0 +1,100 @@
+# Lexikon {.unnumbered}
+
+## <span style="color:RosyBrown;">A</span>
+
+### Argument
+Ein Argument...
+
+## <span style="color:RosyBrown;">B</span>
+
+## <span style="color:RosyBrown;">C</span>
+
+## <span style="color:RosyBrown;">D</span>
+
+## <span style="color:RosyBrown;">E</span>
+
+## <span style="color:RosyBrown;">F</span>
+
+### Funktion
+Eine Funktion kannst du dir vorstellen wie ein Werkzeug. 
+Jedes Werkzeug kann dir helfen bestimmte Aufgaben zu erledigen.
+Ein Hammer ist beispielsweise ein Werkzeug (Funktion), welches dir helfen kann einen Nagel einzuschlagen (Aufgabe).
+In _R_ hat eine Funktion einen Namen und dahinter zwei Klammern.
+Die Klammern sind nützlich, denn die meisten Funktionen brauchen, um ihre Aufgabe gut erledigen zu können Infos oder Material von dir.
+Diese werden als Argumente in den Klammern eingegeben.
+Um einen Hammer nutzen zu können, brauchst du beispielsweise einen Nagel (Argument) und einen Ort wo du diesen einschlagen möchtest (Argument). Du kannst auch bestimmen in welchem Winkel (Argument) du den Nagel einschlagen möchtest. 
+Beispiel: `hammer(nagel, wand, im rechten Winkel)`
+
+## <span style="color:RosyBrown;">G</span>
+
+## <span style="color:RosyBrown;">H</span>
+
+### HTML
+
+HTML (Hypertext Markup Language) ist eine Auszeichnungssprache, die verwendet wird, um Webseiten zu strukturieren und Inhalte wie Text, Bilder und Links darzustellen. 
+Es ist die Grundlage jeder Webseite und bestimmt, wie Inhalte im Browser angezeigt werden.
+
+## <span style="color:RosyBrown;">I</span>
+
+## <span style="color:RosyBrown;">J</span>
+
+## <span style="color:RosyBrown;">K</span>
+
+## <span style="color:RosyBrown;">L</span>
+
+## <span style="color:RosyBrown;">M</span>
+
+## <span style="color:RosyBrown;">N</span>
+
+## <span style="color:RosyBrown;">O</span>
+
+## <span style="color:RosyBrown;">P</span>
+
+### Programmiersprache
+
+Stell dir vor, ein Computer ist wie ein Roboter. 
+Er versteht aber keine normale Sprache wie Deutsch oder Englisch. 
+Damit er also weiss, was er tun soll, braucht er Anweisungen in seiner Sprache.
+Diese besonderen Anweisungen nennt man Programmier-Code.
+Code kann in verschiedenen Sprachen geschrieben werden.
+Eine Programmiersprache ist also eine Art Geheimsprache zwischen dir und dem Computer. 
+Mit ihr kannst du ihm sagen:
+
+- "Schreibe diesen Text!"
+
+- „Male ein Bild!“
+
+- „Rechne etwas aus!“
+
+oder sogar 
+
+- „Erstelle eine Website!"
+
+Es gibt viele verschiedene Programmiersprachen.
+Einige bekannte heissen z.B. Python, JavaScript oder Scratch.
+Mit einer Programmiersprache kannst du dem Computer also befehlen, etwas Cooles zu machen!
+
+### Python
+
+## <span style="color:RosyBrown;">Q</span>
+
+## <span style="color:RosyBrown;">R</span>
+
+### R
+
+## <span style="color:RosyBrown;">S</span>
+
+## <span style="color:RosyBrown;">T</span>
+
+## <span style="color:RosyBrown;">U</span>
+
+## <span style="color:RosyBrown;">V</span>
+
+## <span style="color:RosyBrown;">W</span>
+
+## <span style="color:RosyBrown;">X</span>
+
+## <span style="color:RosyBrown;">Y</span>
+
+## <span style="color:RosyBrown;">Z</span>
+

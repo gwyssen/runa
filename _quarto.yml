@@ -1,0 +1,64 @@
+project:
+  type: book
+  output-dir: docs
+book:
+  title: Runa
+  page-footer: Copyright 2025, Gerda Wyssen & Elin Wyssen
+  edition: 1
+  page-navigation: true
+  search: false
+  license: CC BY SA
+  chapters:
+  - index.qmd
+  - chapter_1.qmd
+  - chapter_2.qmd
+  - chapter_3.qmd
+  - chapter_4.qmd
+  #- chapter_5.qmd
+  #- chapter_6.qmd
+  #- chapter_7.qmd
+  #- chapter_8.qmd
+  #- chapter_9.qmd
+  #- infos_und_hilfe.qmd
+  - lexikon.qmd
+format:
+  html:
+    theme:
+      light:
+      - sketchy
+      #- customstyle.scss
+    fontsize: 25pt
+    grid:
+      sidebar-width: 400px
+      body-width: 1500px
+      margin-width: 200px
+      gutter-width: 1.5rem
+    code-background: true
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    css: include/webex.css
+    include-after-body: include/webex.js
+  pdf:
+    documentclass: scrreprt
+custom-callout:
+  tipp:
+    title: "Tipp!"
+    icon-symbol: fa-feather-pointed
+    color: DarkSeaGreen
+  super:
+    title: "Super!"
+    icon-symbol: "fa-paw"
+    color: LightSlateGray
+  info:
+    title: "Info!"
+    icon-symbol: "fa-arrow-right"
+    color: RosyBrown
+  debugging:
+    title: "Debugging!"
+    icon-symbol: "fa-bugs"
+    color: RosyBrown
+filters: 
+  - webr
+  - custom-callout
+  - fontawesome
