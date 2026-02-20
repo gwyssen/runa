@@ -55,6 +55,19 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>
+div.callout-debugging.callout {
+  border-left-color: RosyBrown;
+}
+div.callout-debugging.callout-style-default > .callout-header {
+  background-color: rgb(from RosyBrown r g b / 13%);
+}
+div.callout-debugging .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-debugging.callout-style-default .callout-icon::before, div.callout-debugging.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 6 Free', FontAwesome;
+  font-style: normal;
+  content: '\e4d0' !important;
+  background-image: none;
+}
 div.callout-info.callout {
   border-left-color: RosyBrown;
 }
@@ -66,19 +79,6 @@ div.callout-info.callout-style-default .callout-icon::before, div.callout-info.c
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
   content: '\f061' !important;
-  background-image: none;
-}
-div.callout-tipp.callout {
-  border-left-color: DarkSeaGreen;
-}
-div.callout-tipp.callout-style-default > .callout-header {
-  background-color: rgb(from DarkSeaGreen r g b / 13%);
-}
-div.callout-tipp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-tipp.callout-style-default .callout-icon::before, div.callout-tipp.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 6 Free', FontAwesome;
-  font-style: normal;
-  content: '\f56b' !important;
   background-image: none;
 }
 div.callout-super.callout {
@@ -94,17 +94,17 @@ div.callout-super.callout-style-default .callout-icon::before, div.callout-super
   content: '\f1b0' !important;
   background-image: none;
 }
-div.callout-debugging.callout {
-  border-left-color: RosyBrown;
+div.callout-tipp.callout {
+  border-left-color: DarkSeaGreen;
 }
-div.callout-debugging.callout-style-default > .callout-header {
-  background-color: rgb(from RosyBrown r g b / 13%);
+div.callout-tipp.callout-style-default > .callout-header {
+  background-color: rgb(from DarkSeaGreen r g b / 13%);
 }
-div.callout-debugging .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-debugging.callout-style-default .callout-icon::before, div.callout-debugging.callout-titled .callout-icon::before {
+div.callout-tipp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-tipp.callout-style-default .callout-icon::before, div.callout-tipp.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 6 Free', FontAwesome;
   font-style: normal;
-  content: '\e4d0' !important;
+  content: '\f56b' !important;
   background-image: none;
 }
 </style>
@@ -171,12 +171,6 @@ div.callout-debugging.callout-style-default .callout-icon::before, div.callout-d
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./infos_und_hilfe.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Infos und Hilfe</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./lexikon.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Lexikon</span></a>
   </div>
@@ -214,7 +208,7 @@ div.callout-debugging.callout-style-default .callout-icon::before, div.callout-d
 <p>Etwa auf halbem Weg ruft Ravi plötzlich laut nach Runa. Normalerweise macht er das, wenn er eine Beute entdeckt. Aber dieses Mal ist es keine Beute zum Jagen. Mitten auf einer Lichtung steht ein seltsames Ding.</p>
 <p>Das Ding ist schwarz und aus hartem Material. Auf den ersten Blick findet Runa, das es ziemlich nutzlos aussieht. Essen kann man es jedenfalls nicht merkt sie, als sie kurz daran knabbert. Etwas bewegt sich aber. Ravi hüpft näher und krächzt, “schau mal Runa, das Ding kann man entfalten”. Er steckt seinen Schnabel in einen schmalen Spalt an der Seite des Dings und tatsächlich, es klappt auf.</p>
 <p>Runa und Ravi beugen sich gespannt vor: Was wohl darin zu finden ist? Futter? Gold? Eine Lösung für ihr Problem? Etwas um die Menschen zu vertreiben? Eine Karte für einen neuen Ort für das Flussrudel?</p>
-<p>Runa und Ravi erschrecken und springen schnell zurück: Beim Öffnen flackert die Innenseite des Dings auf. Aber Ravi fasst sich schnell wieder. “Ich weiss was ist, Runa! Das ist so ein Menschending.”, krächzt er aufgeregt. “Ich hab das schon mal gesehen. Die drücken darauf herum und mögen das wahnsinnig gern. Hier schau, da kann man die Tasten drücken und wenn man das richtig macht, kann der Computer zaubern!”</p>
+<p>Runa und Ravi erschrecken und springen schnell zurück: Beim Öffnen flackert die Innenseite des Dings auf. Aber Ravi fasst sich schnell wieder. “Ich weiss was ist, Runa! Das ist so ein Menschending.”, krächzt er aufgeregt. “Ich hab das schon mal gesehen. Die drücken darauf herum und mögen das wahnsinnig gern. Manchmal können sie gar nicht damit aufhören rumzudrücken. Hier schau, da kann man die Tasten drücken und wenn man das richtig macht, kann der Computer zaubern!”</p>
 <p>Runa ist noch skeptisch aber setzt sich nochmals vor das Ding hin. “Kann es uns einen neuen Ort zaubern?” fragt Runa, immer noch etwas enttäuscht. “Vielleicht”, meint Ravi hoffnungsvoll. “Probieren wirs aus. Verlieren können wir nichts.”</p>
 <p>Auf dem Bildschirm erscheint ein Text.</p>
 <p><code>PASSWORT EINGEBEN</code> <input class="webex-solveme nospaces" size="4" data-answer="[&quot;1000&quot;]">.</p>

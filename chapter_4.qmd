@@ -68,7 +68,7 @@ Das Mädchen sagt, "es müssen natürlich `r webexercises::fitb(10000)` sein".
 <aside> <i class="fa-solid fa-arrow-left"></i> Hinweis: In diesen Bereich kannst du eine Lösung eingeben. Leuchtet das Feld grün, ist die eingegebene Zahl richtig. Leuchtet das Feld rot, ist sie noch nicht korrekt.
 
 `r webexercises::hide("Lösung")`
-`1000`
+`10000`
 `r webexercises::unhide()`
 
 </aside>
